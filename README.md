@@ -9,3 +9,4 @@ Repozytorium zawiera cały kod źródłowy napisany na potrzeby przedmiotu "Mode
 - [MP03: Dziedziczenie](link)
 - [MP04: Ograniczenia](link)
 - [MP05: Model relacyjny](link)
+- [Projekt końcowy](link)

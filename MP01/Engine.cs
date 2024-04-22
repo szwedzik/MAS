@@ -8,8 +8,7 @@
 
 public class Engine
 {
-    // Atrybuty klasowe
-    public string? Type { get; set; }
+    public string Type { get; set; }
     public int HorsePower { get; set; }
     public double Capacity { get; set; }
     public bool Turbo { get; set; }

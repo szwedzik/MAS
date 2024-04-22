@@ -55,19 +55,19 @@
     ]
   },
   "packageFolders": {
-    "/Users/ezi/.nuget/packages/": {}
+    "C:\\Users\\Paweł\\.nuget\\packages\\": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "/Users/ezi/RiderProjects/MP01/MP01/MP01.csproj",
+      "projectUniqueName": "C:\\Users\\Paweł\\RiderProjects\\MAS\\MP01\\MP01.csproj",
       "projectName": "MP01",
-      "projectPath": "/Users/ezi/RiderProjects/MP01/MP01/MP01.csproj",
-      "packagesPath": "/Users/ezi/.nuget/packages/",
-      "outputPath": "/Users/ezi/RiderProjects/MP01/MP01/obj/",
+      "projectPath": "C:\\Users\\Paweł\\RiderProjects\\MAS\\MP01\\MP01.csproj",
+      "packagesPath": "C:\\Users\\Paweł\\.nuget\\packages\\",
+      "outputPath": "C:\\Users\\Paweł\\RiderProjects\\MAS\\MP01\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
-        "/Users/ezi/.nuget/NuGet/NuGet.Config"
+        "C:\\Users\\Paweł\\AppData\\Roaming\\NuGet\\NuGet.Config"
       ],
       "originalTargetFrameworks": [
         "net8.0"
@@ -112,7 +112,7 @@
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "/Users/ezi/.dotnet/sdk/8.0.100/PortableRuntimeIdentifierGraph.json"
+        "runtimeIdentifierGraphPath": "C:\\Users\\Paweł\\.dotnet\\sdk\\8.0.100/PortableRuntimeIdentifierGraph.json"
       }
     }
   }
