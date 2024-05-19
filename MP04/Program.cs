@@ -42,7 +42,7 @@ class Program
         Retro retro = new Retro();
         Modern modern = new Modern();
         
-        XCar car1 = new XCar("5UXWX9C55DLK59863", "BMW", "M4", 1999`);
+        XCar car1 = new XCar("5UXWX9C55DLK59863", "BMW", "M4", 1999);
         XCar car2 = new XCar("WBANX91089CU47561", "BMW", "M1", 2023);
         car1.AssignClass(retro, modern);
         car2.AssignClass(retro, modern);
