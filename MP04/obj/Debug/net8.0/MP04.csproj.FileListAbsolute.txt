@@ -1,0 +1,15 @@
+C:\Users\Paweł\RiderProjects\MAS\MP04\bin\Debug\net8.0\MP04.exe
+C:\Users\Paweł\RiderProjects\MAS\MP04\bin\Debug\net8.0\MP04.deps.json
+C:\Users\Paweł\RiderProjects\MAS\MP04\bin\Debug\net8.0\MP04.runtimeconfig.json
+C:\Users\Paweł\RiderProjects\MAS\MP04\bin\Debug\net8.0\MP04.dll
+C:\Users\Paweł\RiderProjects\MAS\MP04\bin\Debug\net8.0\MP04.pdb
+C:\Users\Paweł\RiderProjects\MAS\MP04\obj\Debug\net8.0\MP04.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Paweł\RiderProjects\MAS\MP04\obj\Debug\net8.0\MP04.AssemblyInfoInputs.cache
+C:\Users\Paweł\RiderProjects\MAS\MP04\obj\Debug\net8.0\MP04.AssemblyInfo.cs
+C:\Users\Paweł\RiderProjects\MAS\MP04\obj\Debug\net8.0\MP04.csproj.CoreCompileInputs.cache
+C:\Users\Paweł\RiderProjects\MAS\MP04\obj\Debug\net8.0\MP04.sourcelink.json
+C:\Users\Paweł\RiderProjects\MAS\MP04\obj\Debug\net8.0\MP04.dll
+C:\Users\Paweł\RiderProjects\MAS\MP04\obj\Debug\net8.0\refint\MP04.dll
+C:\Users\Paweł\RiderProjects\MAS\MP04\obj\Debug\net8.0\MP04.pdb
+C:\Users\Paweł\RiderProjects\MAS\MP04\obj\Debug\net8.0\MP04.genruntimeconfig.cache
+C:\Users\Paweł\RiderProjects\MAS\MP04\obj\Debug\net8.0\ref\MP04.dll
