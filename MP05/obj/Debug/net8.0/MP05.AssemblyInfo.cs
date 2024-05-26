@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("MP05")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+eca5e2edb7dac596deab81b1604e94d6aeeb3fdf")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+53182d2266ded2a1cc9ec2855a39631713cb339f")]
 [assembly: System.Reflection.AssemblyProductAttribute("MP05")]
 [assembly: System.Reflection.AssemblyTitleAttribute("MP05")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
