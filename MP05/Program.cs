@@ -43,7 +43,7 @@ public class Program
            
             foreach (var rental in rentals)
             {
-                Console.WriteLine($"Customer: {rental.Customer.Name} {rental.Customer.Surname}, Vehicle: {rental.Vehicle.Brand} {rental.Vehicle.Model} ({rental.Vehicle.PlateNumber}), Rental Date: {rental.StartDate.ToLocalTime()}, Return Date: {rental.ReturnDate.ToLocalTime()}, Total price: ${rental.Vehicle.PricePerDay * (rental.ReturnDate - rental.StartDate).Days}");
+                Console.WriteLine($"Customer: {rental.Customer.Name} {rental.Customer.Surname}, Vehicle: {rental.Vehicle.Brand} {rental.Vehicle.Model} ({rental.Vehicle.PlateNumber}), Rental Date: {rental.StartDate.ToLocalTime()}, Return Date: {rental.ReturnDate.ToLocalTime()}, Rented for: {(rental.ReturnDate - rental.StartDate).TotalDays} days, Total price: ${rental.Vehicle.PricePerDay * (rental.ReturnDate - rental.StartDate).Days}");
             }  
                 
         } catch (Exception ex)
